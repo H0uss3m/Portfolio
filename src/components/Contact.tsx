@@ -3,7 +3,7 @@ import { site } from "@/content/home";
 import { CopyEmail } from "./CopyEmail";
 
 const outline =
-  "rounded-lg border-[1.5px] border-white px-[26px] py-3.5 font-semibold text-white no-underline";
+  "rounded-lg border-[1.5px] border-white px-3 py-3.5 text-center font-semibold text-white no-underline lg:px-[26px]";
 
 export function Contact({ lang }: { lang: Lang }) {
   const t = ui[lang];
@@ -14,9 +14,10 @@ export function Contact({ lang }: { lang: Lang }) {
           {t.contactTitle}
         </h2>
         <p className="mb-7 max-w-[560px] text-lg">{t.contactText}</p>
-        <div className="flex flex-wrap gap-3">
+        {/* Below desktop: full-width email and CV, then GitHub and LinkedIn in two equal columns. */}
+        <div className="grid grid-cols-2 gap-3 lg:flex lg:flex-wrap">
           <CopyEmail lang={lang} variant="button" />
-          <a href={site.cv} target="_blank" rel="noopener" className={outline}>
+          <a href={site.cv} target="_blank" rel="noopener" className={`col-span-2 ${outline}`}>
             {t.cvLabel} ↓
           </a>
           <a href={site.github} target="_blank" rel="noopener noreferrer" className={outline}>
