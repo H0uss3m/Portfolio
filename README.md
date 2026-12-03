@@ -2,6 +2,8 @@
 
 Portfolio développeur front-end (React / Next.js), bilingue FR / EN.
 
+**En ligne :** https://portfolio-eight-kappa-4q56orf3it.vercel.app/fr
+
 - **Next.js 16** (App Router, pages statiques `/fr` et `/en`), **React 19**, **TypeScript**
 - **Tailwind CSS 4**, polices auto-hébergées (`@fontsource-variable`)
 - 5 études de cas (`/fr/projects/manutan`, `reals`, `rept`, `seenk`, `chateau-de-la-barre`)
