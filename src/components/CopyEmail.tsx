@@ -69,9 +69,9 @@ export function CopyEmail({ lang, variant }: { lang: Lang; variant: "button" | "
       type="button"
       onClick={copy}
       aria-label={t.copyLabel}
-      className="inline-flex cursor-pointer flex-wrap items-center gap-3 break-words rounded-lg border-0 bg-white px-[26px] py-3.5 text-left font-semibold text-ink"
+      className="inline-flex max-w-full cursor-pointer flex-wrap items-center gap-3 rounded-lg border-0 bg-white px-4 py-3.5 text-left font-semibold text-ink sm:px-[26px]"
     >
-      <span>{site.email}</span>
+      <span className="min-w-0 wrap-anywhere">{site.email}</span>
       <span className="inline-flex items-center">{icon}</span>
       <span className="sr-only" role="status">{copied ? t.copied : ""}</span>
     </button>
