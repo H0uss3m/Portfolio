@@ -29,19 +29,3 @@ Node 20.9 ou plus récent.
 | Logos de la grille de compétences | `src/content/tech.ts` |
 | Images et CV | `public/images`, `public/docs` |
 | Couleurs et polices | `src/app/globals.css` (bloc `@theme`) |
-
-## Mettre sur GitHub
-
-```bash
-git init -b main
-git add .
-git commit -m "Initial commit"
-git remote add origin https://github.com/H0uss3m/portfolio.git
-git push -u origin main
-```
-
-## Déployer sur Vercel
-
-1. Importer le dépôt sur vercel.com, aucun réglage requis (Next.js est détecté).
-2. Ajouter ton domaine dans **Settings → Domains**.
-3. Optionnel : variable `NEXT_PUBLIC_SITE_URL=https://ton-domaine.fr` pour le sitemap et les balises Open Graph.
