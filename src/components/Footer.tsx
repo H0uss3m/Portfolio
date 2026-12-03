@@ -20,7 +20,7 @@ export function Footer({ lang }: { lang: Lang }) {
             <a className={link} href="#stack">{t.navSkills}</a>
             <a className={link} href="#contact">{t.navContact}</a>
           </nav>
-          <div className="flex flex-col gap-0.5">
+          <div className="flex min-w-0 max-w-full flex-col items-start gap-0.5">
             <CopyEmail lang={lang} variant="link" />
             <a className={link} href={site.cv} target="_blank" rel="noopener">{t.cvLabel}</a>
             <a className={link} href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
