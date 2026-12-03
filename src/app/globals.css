@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/jetbrains-mono";
+
+@theme {
+  --breakpoint-md: 820px;
+
+  --color-cream: #f5f1e8;
+  --color-ink: #14130f;
+  --color-card: #fffdf8;
+  --color-line: #dcd6c6;
+  --color-line-strong: #bdb6a3;
+  --color-line-soft: #e4decf;
+  --color-header-line: #d4cdbb;
+  --color-sand: #e9e3d2;
+  --color-muted: #4a473e;
+  --color-body: #2e2c26;
+  --color-eyebrow: #6b6554;
+  --color-accent: #1e40af;
+  --color-night: #1e1d18;
+  --color-night-line: #3a382f;
+  --color-fog: #c9c3b0;
+  --color-fog-light: #d4cdbb;
+  --color-sky: #9db4ff;
+  --color-ok: #1e8e5a;
+
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Stack grid: dark tiles that flip to the brand colour on hover / focus. */
+.techgrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 14px;
+}
+.tech {
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: var(--color-night);
+  border: 1px solid var(--color-night-line);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: transform 0.2s, background 0.2s;
+}
+.tech svg {
+  width: 38%;
+  height: 38%;
+  fill: var(--color-cream);
+  opacity: 0.85;
+  transition: fill 0.2s, opacity 0.2s, transform 0.2s;
+}
+.techname {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-ink);
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.2s, transform 0.2s;
+  text-align: center;
+  padding: 0 4px;
+}
+.tech:hover,
+.tech:focus-visible {
+  background: var(--color-cream);
+  transform: translateY(-4px) rotate(-1.5deg);
+}
+.tech:hover svg,
+.tech:focus-visible svg {
+  fill: var(--brand);
+  opacity: 1;
+  transform: scale(1.15);
+}
+.tech:hover .techname,
+.tech:focus-visible .techname {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (hover: none) {
+  .techname {
+    opacity: 1;
+    transform: none;
+    color: var(--color-fog);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tech,
+  .tech svg,
+  .techname {
+    transition: none;
+  }
+}
