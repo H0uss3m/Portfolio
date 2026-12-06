@@ -26,9 +26,9 @@ function LangMenu({ lang }: { lang: Lang }) {
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className="flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border-[1.5px] border-ink bg-cream px-3 text-[15px] font-semibold text-ink"
+        className="flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border-2 border-ink bg-cream px-3 text-[15px] font-semibold text-ink"
       >
-        <Flag lang={lang} />
+        <span className="max-[340px]:hidden"><Flag lang={lang} /></span>
         <span>{lang.toUpperCase()}</span>
         <Chevron />
       </button>
@@ -71,9 +71,9 @@ function Brand({ lang }: { lang: Lang }) {
   return (
     <Link
       href={`/${lang}`}
-      className="whitespace-nowrap py-2 font-display text-[clamp(15px,4.6vw,21px)] font-bold tracking-[-0.02em] no-underline"
+      className="whitespace-nowrap py-2 font-display text-[clamp(15px,4.6vw,21px)] font-extrabold tracking-[-0.02em] no-underline"
     >
-      <span className="max-[480px]:hidden">Houssem BEN MUSTAPHA</span>
+      <span className="max-[480px]:hidden">Houssem Ben Mustapha</span>
       <span className="hidden max-[480px]:inline">Houssem B.M.</span>
       <span className="text-accent">.</span>
     </Link>
@@ -95,7 +95,7 @@ export function Header({ lang, variant, wide = false }: { lang: Lang; variant: "
     <header className="sticky top-0 z-30 border-b border-header-line bg-cream">
       <nav aria-label={t.navLabel} className={`${wrap} flex items-center justify-between gap-3 py-2`}>
         <Brand lang={lang} />
-        <div className="flex items-center gap-4 md:gap-5">
+        <div className="flex items-center gap-2 min-[360px]:gap-4 md:gap-5">
           {variant === "home" ? (
             <>
               <div className="hidden items-center gap-[22px] text-[15px] font-medium md:flex">
@@ -108,7 +108,7 @@ export function Header({ lang, variant, wide = false }: { lang: Lang; variant: "
               <LangMenu lang={lang} />
               <a
                 href="#contact"
-                className="hidden rounded-lg bg-accent px-5 py-2.5 text-[15px] font-semibold text-white no-underline md:block"
+                className="hidden rounded-lg bg-ink px-5 py-2.5 text-[15px] font-semibold text-cream no-underline md:block"
               >
                 {t.navContact}
               </a>
@@ -124,14 +124,6 @@ export function Header({ lang, variant, wide = false }: { lang: Lang; variant: "
             </>
           ) : (
             <>
-              <Link
-                href={`/${lang}#projets`}
-                aria-label={t.back}
-                className="flex min-h-11 items-center gap-1.5 text-[15px] font-medium no-underline hover:underline"
-              >
-                <span aria-hidden="true">←</span>
-                <span className="max-md:hidden">{t.back}</span>
-              </Link>
               <LangMenu lang={lang} />
             </>
           )}
@@ -152,7 +144,7 @@ export function Header({ lang, variant, wide = false }: { lang: Lang; variant: "
           <a
             href="#contact"
             onClick={() => setMenu(false)}
-            className="mt-3 rounded-lg bg-accent px-5 py-3.5 text-center font-semibold text-white no-underline"
+            className="mt-3 rounded-lg bg-ink px-5 py-2.5 text-center text-base font-semibold text-cream no-underline"
           >
             {t.navContact}
           </a>

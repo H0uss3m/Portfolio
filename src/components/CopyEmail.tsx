@@ -69,7 +69,7 @@ export function CopyEmail({ lang, variant }: { lang: Lang; variant: "button" | "
       type="button"
       onClick={copy}
       aria-label={t.copyLabel}
-      className="col-span-2 inline-flex min-w-0 max-w-full cursor-pointer items-center justify-center gap-3 rounded-lg border-0 bg-white px-4 py-3.5 text-left font-semibold text-ink lg:px-[26px]"
+      className="col-span-2 inline-flex min-w-0 max-w-full cursor-pointer items-center justify-center gap-3 border-2 border-ink bg-ink px-4 py-2.5 text-left font-display text-base font-bold text-cream lg:py-3.5 lg:text-[19px] lg:px-[26px]"
     >
       <span className="min-w-0 truncate">{site.email}</span>
       <span className="inline-flex flex-none items-center">{icon}</span>

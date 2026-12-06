@@ -310,10 +310,6 @@ export const caseStudies: Record<string, Record<Lang, CaseStudy>> = {
         {
           "k": "Équipe",
           "v": "5 personnes"
-        },
-        {
-          "k": "Site",
-          "v": "square-gambetta.ch"
         }
       ],
       "sections": [
@@ -374,10 +370,6 @@ export const caseStudies: Record<string, Record<Lang, CaseStudy>> = {
         {
           "k": "Team",
           "v": "5 people"
-        },
-        {
-          "k": "Site",
-          "v": "square-gambetta.ch"
         }
       ],
       "sections": [

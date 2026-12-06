@@ -11,7 +11,7 @@ export function Footer({ lang }: { lang: Lang }) {
       <div className="mx-auto w-full max-w-[1100px] px-5 pb-8 pt-12 md:px-10">
         <div className="flex flex-wrap justify-between gap-x-16 gap-y-8">
           <div className="min-w-0 flex-[1_1_260px]">
-            <div className="font-display text-2xl font-bold tracking-[-0.02em]">Houssem BEN MUSTAPHA</div>
+            <div className="font-display text-2xl font-bold tracking-[-0.02em]">Houssem Ben Mustapha</div>
             <div className="mt-1.5 font-mono text-[14.5px] text-fog">{t.role}</div>
           </div>
           <nav aria-label={t.footNav} className="flex flex-col gap-0.5">

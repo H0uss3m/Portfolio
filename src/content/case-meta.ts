@@ -34,7 +34,6 @@ export const caseMeta: Record<Slug, CaseMeta> = {
     fullCount: 1,
   },
   rept: {
-    visit: { href: "https://square-gambetta.ch/", label: "square-gambetta.ch" },
     shots: [],
     fullCount: 0,
   },

@@ -33,7 +33,7 @@ export function Perf({ lang }: { lang: Lang }) {
             aria-label={d.name}
             className="min-w-0 flex-[1_1_360px] rounded-2xl border border-line bg-card p-6"
           >
-            <h3 className="mb-5 mt-0 font-mono text-sm font-semibold uppercase tracking-[0.04em] text-muted">
+            <h3 className="mb-5 mt-0 text-base font-bold text-muted">
               {d.name}
             </h3>
             <ul className="mb-6 flex list-none flex-wrap gap-x-3 gap-y-4 p-0">
@@ -70,7 +70,7 @@ export function Perf({ lang }: { lang: Lang }) {
           </section>
         ))}
       </div>
-      <div className="flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl bg-ink px-6 py-5 text-cream">
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-3 bg-night px-6 py-5 text-cream">
         <div className="min-w-0 flex-[1_1_300px]">
           <div className="font-display text-xl font-bold">{f.fieldTitle}</div>
           <div className="mt-1 text-[15px] text-fog-light">{f.fieldText}</div>
@@ -79,7 +79,7 @@ export function Perf({ lang }: { lang: Lang }) {
           href={perfData.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="whitespace-nowrap rounded-lg border-[1.5px] border-cream px-[18px] py-2.5 font-semibold text-cream no-underline"
+          className="whitespace-nowrap border-2 border-cream font-display font-bold px-[18px] py-2.5 font-semibold text-cream no-underline"
         >
           {f.link} <span aria-hidden="true">↗</span>
         </a>

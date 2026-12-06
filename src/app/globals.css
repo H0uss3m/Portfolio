@@ -1,33 +1,38 @@
 @import "tailwindcss";
-@import "@fontsource-variable/inter";
-@import "@fontsource-variable/space-grotesk";
-@import "@fontsource-variable/jetbrains-mono";
+@import "@fontsource-variable/bricolage-grotesque/wdth.css";
+@import "@fontsource-variable/newsreader";
 
 @theme {
   --breakpoint-md: 820px;
 
-  --color-cream: #f5f1e8;
-  --color-ink: #14130f;
-  --color-card: #fffdf8;
-  --color-line: #dcd6c6;
-  --color-line-strong: #bdb6a3;
-  --color-line-soft: #e4decf;
-  --color-header-line: #d4cdbb;
-  --color-sand: #e9e3d2;
-  --color-muted: #4a473e;
-  --color-body: #2e2c26;
-  --color-eyebrow: #6b6554;
-  --color-accent: #1e40af;
-  --color-night: #1e1d18;
-  --color-night-line: #3a382f;
-  --color-fog: #c9c3b0;
-  --color-fog-light: #d4cdbb;
-  --color-sky: #9db4ff;
+  /* Paper is a cool sage grey, ink a green-black, forest the one dark field, red the only accent. */
+  --color-cream: #e7ebe5;
+  --color-ink: #0f1f19;
+  --color-card: #f0f3ee;
+  --color-line: #c3ccc2;
+  --color-line-strong: #8f9d93;
+  --color-line-soft: #d3dad1;
+  --color-header-line: #0f1f19;
+  --color-sand: #d8dfd6;
+  --color-muted: #435249;
+  --color-body: #1d2c25;
+  --color-eyebrow: #435249;
+  --color-accent: #b7791f;
+  --color-night: #1d4a38;
+  --color-night-line: #3a6b56;
+  --color-fog: #bfd2c6;
+  --color-fog-light: #d3e0d8;
+  --color-sky: #ffb4a8;
   --color-ok: #1e8e5a;
 
-  --font-sans: "Inter Variable", system-ui, sans-serif;
-  --font-display: "Space Grotesk Variable", "Inter Variable", sans-serif;
-  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 3px;
+  --radius-2xl: 3px;
+
+  --font-sans: "Newsreader Variable", Georgia, serif;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-mono: "Newsreader Variable", Georgia, serif;
 }
 
 html {
@@ -50,74 +55,14 @@ body {
   outline-offset: 3px;
 }
 
-/* Stack grid: dark tiles that flip to the brand colour on hover / focus. */
-.techgrid {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
-  gap: 14px;
-}
-.tech {
-  aspect-ratio: 1;
-  border-radius: 16px;
-  background: var(--color-night);
-  border: 1px solid var(--color-night-line);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  transition: transform 0.2s, background 0.2s;
-}
-.tech svg {
-  width: 38%;
-  height: 38%;
-  fill: var(--color-cream);
-  opacity: 0.85;
-  transition: fill 0.2s, opacity 0.2s, transform 0.2s;
-}
-.techname {
-  font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--color-ink);
-  opacity: 0;
-  transform: translateY(4px);
-  transition: opacity 0.2s, transform 0.2s;
-  text-align: center;
-  padding: 0 4px;
-}
-.tech:hover,
-.tech:focus-visible {
-  background: var(--color-cream);
-  transform: translateY(-4px) rotate(-1.5deg);
-}
-.tech:hover svg,
-.tech:focus-visible svg {
-  fill: var(--brand);
-  opacity: 1;
-  transform: scale(1.15);
-}
-.tech:hover .techname,
-.tech:focus-visible .techname {
-  opacity: 1;
-  transform: translateY(0);
-}
-@media (hover: none) {
-  .techname {
-    opacity: 1;
-    transform: none;
-    color: var(--color-fog);
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .tech,
-  .tech svg,
-  .techname {
-    transition: none;
+}
+
+@media (min-width: 820px) {
+  body {
+    font-size: 19px;
   }
 }
